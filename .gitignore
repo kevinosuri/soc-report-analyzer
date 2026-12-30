@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+.env.*
+/local_reports/
+/local_outputs/
+*-review.json
+.DS_Store
